@@ -14,7 +14,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.654.0",
+    "@aws-sdk/client-s3": "^3.1055.0",
     "@prisma/client": "^5.13.0",
     "@tsconfig/node22": "^22.0.0",
     "@types/cookie-session": "^2.0.49",
