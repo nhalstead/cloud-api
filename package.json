@@ -33,7 +33,7 @@
     "semver": "^7.6.3",
     "ts-node": "^10.9.2",
     "typescript": "^5.4.5",
-    "ws": "^8.17.0"
+    "ws": "^8.21.0"
   },
   "optionalDependencies": {
     "bufferutil": "^4.0.8"
