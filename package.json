@@ -23,7 +23,7 @@
     "@types/ws": "^8.5.10",
     "cookie-session": "^2.1.0",
     "cors": "^2.8.5",
-    "express": "^4.19.2",
+    "express": "^4.22.2",
     "helmet": "^7.1.0",
     "http-proxy-middleware": "^3.0.0",
     "jose": "^5.2.4",
